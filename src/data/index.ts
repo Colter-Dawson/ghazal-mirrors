@@ -17,5 +17,7 @@ export function displayName(c: Character): string {
 
 /** Resolve an outline path against the deploy base so it works from any subfolder. */
 export function assetUrl(path: string): string {
-  return import.meta.env.BASE_URL + path.replace(/^\//, '')
+  // Absolute URL, so it also works inside CSS (mask-image), which resolves relative URLs against the stylesheet.
+  const base = new URL(import.meta.env.BASE_URL, window.location.href)
+  return new URL(path.replace(/^\//, ''), base).href
 }
