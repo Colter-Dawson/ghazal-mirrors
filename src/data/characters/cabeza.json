@@ -1,0 +1,375 @@
+{
+  "id": "cabeza",
+  "order": 3,
+  "name": "Álvar Núñez Cabeza de Vaca",
+  "shortName": "Cabeza de Vaca",
+  "pronoun": "his",
+  "source": "La Relación (1542)",
+  "era": "16th-century Spain and the Americas",
+  "accent": "#7A5A1E",
+  "outline": "outlines/cabeza.svg",
+  "lens": {
+    "summary": "Cabeza de Vaca after his eight-year journey, writing La Relación for the king: a former conquistador turned healer and witness.",
+    "values": [
+      "Mercy and kindness toward native peoples",
+      "Humility, learned through hunger, nakedness and slavery",
+      "Healing and Christian faith",
+      "Shared humanity across peoples"
+    ],
+    "condemns": [
+      "Greed for gold",
+      "Conquest and cruelty done in God's name",
+      "Enslaving native peoples"
+    ],
+    "sources": [
+      "La Relación, Proem (a true account for the king)",
+      "Ch. 10–12 (the rafts, Narváez's \"every man for himself,\" the people of Malhado weep for the castaways)",
+      "Ch. 15–22 (life as slave, trader and healer)",
+      "Ch. 32–34 (meeting Spanish slavers; native peoples must be won by kindness)"
+    ]
+  },
+  "ghazal": {
+    "self": {
+      "couplets": [
+        [
+          "I sailed across the world from Seville, holding my sword and a seal, so confident in this land,",
+          "Hundreds of men under my command, convinced we were heaven-sent in this land."
+        ],
+        [
+          "We arrived, and to our dismay, the tyrant land Florida, dangerous and deathly,",
+          "Eating our horses and what we could find to continue our time spent in this land."
+        ],
+        [
+          "Desperate to escape, we crafted sails from scrap, a desperate attempt; we leapt from land.",
+          "Harsh winds and waters were our only guide; our makeshifts crumbled from torment in this land."
+        ],
+        [
+          "The people we crushed, killed, and demeaned now sat beside us to comfort and weep;",
+          "Their tears moved my heart, a killer turned kind, only evident in this land."
+        ],
+        [
+          "A slave, then trader, a wanderer I became, to gain all knowledge;",
+          "I wandered and begged, a guest, a dependent in this land."
+        ],
+        [
+          "Eight years walking towards the sunset, till the Christians, they came, chains in their hands;",
+          "I took and hid my brothers from those I once called the same, a penitent in this land."
+        ],
+        [
+          "Cabeza de Vaca, your goal was always gold; you returned empty-handed,",
+          "Not for naught, for better than gold, you found your humanity, forever a resident in this land."
+        ]
+      ]
+    },
+    "povs": {
+      "odysseus": {
+        "status": "draft",
+        "couplets": [
+          [
+            "I sailed across the world from Seville, holding my sword and a seal, so confident in this land,",
+            "Hundreds of spears under my command, convinced we were heaven-sent in this land."
+          ],
+          [
+            "We arrived, and to our dismay, the lawless land Florida, dangerous and deathly,",
+            "Eating our horses and what we could find to continue our time spent in this land."
+          ],
+          [
+            "Cunning to escape, we crafted sails from scrap, a crafty attempt; we leapt from land.",
+            "Poseidon's winds and waters were our only guide; our makeshifts crumbled from torment in this land."
+          ],
+          [
+            "The people we conquered, killed, and despoiled now sat beside us to comfort and weep;",
+            "Their tears moved my heart, a killer turned guest, only evident in this land."
+          ],
+          [
+            "A slave, then trader, a wily one I became, to gain all knowledge;",
+            "I wandered and schemed, a guest, a dependent in this land."
+          ],
+          [
+            "Eight years walking towards the sunset, till my countrymen, they came, chains in their hands;",
+            "I took and hid my hosts from those I once called the same, a penitent in this land."
+          ],
+          [
+            "Cabeza de Vaca, your goal was always gold; you returned empty-handed,",
+            "Not for naught, for better than gold, you found your glory, forever a resident in this land."
+          ]
+        ],
+        "notes": [
+          {
+            "couplet": 1,
+            "line": 2,
+            "original": "men",
+            "replacement": "spears",
+            "why": "Homer counts warriors by their spears and ships; Odysseus would size up a commander by his fighting strength."
+          },
+          {
+            "couplet": 2,
+            "line": 1,
+            "original": "tyrant",
+            "replacement": "lawless",
+            "why": "Odysseus judges a land by its laws and hospitality, as with the Cyclopes, who \"have no assemblies and no laws\" (Book 9)."
+          },
+          {
+            "couplet": 3,
+            "line": 1,
+            "original": "Desperate",
+            "replacement": "Cunning",
+            "why": "Odysseus built his own raft to escape Calypso's island (Book 5); he would praise the craft, not the desperation."
+          },
+          {
+            "couplet": 3,
+            "line": 1,
+            "original": "desperate",
+            "replacement": "crafty",
+            "why": "Craft (mētis) is Odysseus's highest skill; a homemade boat is a clever plan, not a desperate one."
+          },
+          {
+            "couplet": 3,
+            "line": 2,
+            "original": "Harsh",
+            "replacement": "Poseidon's",
+            "why": "Odysseus knows storms are sent by a god; Poseidon wrecked his own raft (Book 5)."
+          },
+          {
+            "couplet": 5,
+            "line": 1,
+            "original": "wanderer",
+            "replacement": "wily one",
+            "why": "Odysseus is the man \"of many turns\" who saw the cities of many men and learned their minds (Book 1); he hears a wily traveler here."
+          },
+          {
+            "couplet": 5,
+            "line": 2,
+            "original": "begged",
+            "replacement": "schemed",
+            "why": "Odysseus begged in his own hall as a disguise and a plan (Books 17–18); to him a beggar's rags can hide a scheme."
+          },
+          {
+            "couplet": 6,
+            "line": 1,
+            "original": "the Christians",
+            "replacement": "my countrymen",
+            "why": "Odysseus cares about kin and homeland, not religion; he would see the arrivals as Cabeza's own people come at last."
+          },
+          {
+            "couplet": 6,
+            "line": 2,
+            "original": "brothers",
+            "replacement": "hosts",
+            "why": "A guest must protect those who fed him; hiding one's hosts honors xenia, a sacred law to Odysseus."
+          },
+          {
+            "couplet": 7,
+            "line": 2,
+            "original": "humanity",
+            "replacement": "glory",
+            "why": "Odysseus came home with a story worth singing; to him the treasure of a long journey is kleos, a name that lasts."
+          },
+          {
+            "couplet": 4,
+            "line": 1,
+            "original": "crushed, demeaned",
+            "replacement": "conquered, despoiled",
+            "why": "Odysseus is called \"sacker of cities\" with pride; he would name these deeds in the language of victory, not shame."
+          },
+          {
+            "couplet": 4,
+            "line": 2,
+            "original": "kind",
+            "replacement": "guest",
+            "why": "Zeus protects strangers; to Odysseus the miracle is that former enemies honored xenia and made the killer their guest."
+          }
+        ]
+      },
+      "thorfinn": {
+        "status": "draft",
+        "couplets": [
+          [
+            "I sailed across the world from Seville, holding my sword and a seal, so violent in this land,",
+            "Hundreds of warriors under my command, convinced we were heaven-sent in this land."
+          ],
+          [
+            "We arrived, and to our dismay, the unknown land Florida, dangerous and deathly,",
+            "Eating our horses and what we could find to continue our time spent in this land."
+          ],
+          [
+            "Desperate to escape, we crafted sails from scrap, a desperate attempt; we leapt from land.",
+            "Harsh winds and waters were our only guide; our makeshifts crumbled from torment in this land."
+          ],
+          [
+            "The people we crushed, killed, and demeaned now sat beside us to comfort and weep;",
+            "Their tears moved my heart, a killer turned true, only evident in this land."
+          ],
+          [
+            "A slave, then trader, a wanderer I became, to gain all strength;",
+            "I wandered and worked, a guest, a dependent in this land."
+          ],
+          [
+            "Eight years walking towards the sunset, till the slavers, they came, chains in their hands;",
+            "I took and hid my brothers from those I once called the same, a penitent in this land."
+          ],
+          [
+            "Cabeza de Vaca, your goal was always plunder; you returned empty-handed,",
+            "Not for naught, for better than gold, you found no enemies, forever a resident in this land."
+          ]
+        ],
+        "notes": [
+          {
+            "couplet": 1,
+            "line": 1,
+            "original": "confident",
+            "replacement": "violent",
+            "why": "Thorfinn learned that a man arriving sword in hand, sure of himself, brings violence wherever he lands."
+          },
+          {
+            "couplet": 1,
+            "line": 2,
+            "original": "men",
+            "replacement": "warriors",
+            "why": "Thorfinn grew up among Askeladd's warband; he sees an armed company as warriors on their way to kill."
+          },
+          {
+            "couplet": 2,
+            "line": 1,
+            "original": "tyrant",
+            "replacement": "unknown",
+            "why": "Thorfinn dreams of an unknown land across the western ocean (Vinland); he would not blame a land for its dangers."
+          },
+          {
+            "couplet": 4,
+            "line": 2,
+            "original": "kind",
+            "replacement": "true",
+            "why": "Thors taught that a true warrior needs no sword; Cabeza putting down his weapons makes him, in Thorfinn's eyes, a true warrior."
+          },
+          {
+            "couplet": 5,
+            "line": 2,
+            "original": "begged",
+            "replacement": "worked",
+            "why": "Thorfinn found his redemption in hard labor clearing fields, so he notices work rather than begging."
+          },
+          {
+            "couplet": 6,
+            "line": 1,
+            "original": "Christians",
+            "replacement": "slavers",
+            "why": "Once a slave himself, Thorfinn names men with chains by what they do: they are slavers."
+          },
+          {
+            "couplet": 7,
+            "line": 1,
+            "original": "gold",
+            "replacement": "plunder",
+            "why": "Thorfinn spent his youth on raids for loot; he sees a gold-seeking voyage as plunder by another name."
+          },
+          {
+            "couplet": 5,
+            "line": 1,
+            "original": "knowledge",
+            "replacement": "strength",
+            "why": "Thors taught that true strength needs no sword; Thorfinn would see years of slavery and labor as where that strength is won (Farmland arc)."
+          },
+          {
+            "couplet": 7,
+            "line": 2,
+            "original": "your humanity",
+            "replacement": "no enemies",
+            "why": "Thorfinn's own revelation, \"I have no enemies,\" is what he believes Cabeza found among the people he once fought."
+          }
+        ]
+      },
+      "bremer": {
+        "status": "draft",
+        "couplets": [
+          [
+            "I sailed across the world from Seville, holding my sword and a seal, so confident in this land,",
+            "Hundreds of homesick men under my command, convinced we were heaven-sent in this land."
+          ],
+          [
+            "We arrived, and to our dismay, the wild land Florida, dangerous and deathly,",
+            "Eating our horses and what we could find to continue our time spent in this land."
+          ],
+          [
+            "Desperate to escape, we crafted sails from scrap, a desperate attempt; we leapt from land.",
+            "Harsh winds and waters were our only guide; our makeshifts crumbled from torment in this land."
+          ],
+          [
+            "The families we crushed, killed, and demeaned now sat beside us to comfort and weep;",
+            "Their tears moved my heart, a killer turned kind, only evident in this land."
+          ],
+          [
+            "A slave, then trader, a homeless man I became, to gain all knowledge;",
+            "I wandered and lodged, a guest, a dependent in this land."
+          ],
+          [
+            "Eight years walking towards the sunset, till the slaveholding Christians, they came, chains in their hands;",
+            "I took and sheltered my brothers from those I once called the same, a penitent in this land."
+          ],
+          [
+            "Cabeza de Vaca, your goal was always gold; you returned empty-handed,",
+            "Not for naught, for better than gold, you found a home, forever a resident in this land."
+          ]
+        ],
+        "notes": [
+          {
+            "couplet": 2,
+            "line": 1,
+            "original": "tyrant",
+            "replacement": "wild",
+            "why": "Bremer calls America \"the wild young world\" in her own ghazal; to her the land is wild, not cruel."
+          },
+          {
+            "couplet": 4,
+            "line": 1,
+            "original": "people",
+            "replacement": "families",
+            "why": "Bremer sees society through households; the people harmed were families with homes of their own."
+          },
+          {
+            "couplet": 5,
+            "line": 1,
+            "original": "wanderer",
+            "replacement": "homeless man",
+            "why": "For Bremer the worst of his trials is not slavery or hunger alone but having no home anywhere."
+          },
+          {
+            "couplet": 5,
+            "line": 2,
+            "original": "begged",
+            "replacement": "lodged",
+            "why": "Bremer herself traveled as a guest lodging in American homes; she recognizes the life of a dependent guest."
+          },
+          {
+            "couplet": 6,
+            "line": 1,
+            "original": "the",
+            "replacement": "the slaveholding",
+            "why": "Bremer was shocked to find slavery in a Christian republic and called out the hypocrisy in her letters from the South."
+          },
+          {
+            "couplet": 6,
+            "line": 2,
+            "original": "hid",
+            "replacement": "sheltered",
+            "why": "To Bremer, protecting people means giving them shelter, the first work of any home."
+          },
+          {
+            "couplet": 7,
+            "line": 2,
+            "original": "your humanity",
+            "replacement": "a home",
+            "why": "Like Bremer finding \"in every hearth\" a counterpart of home, she believes Cabeza found a home among strangers."
+          },
+          {
+            "couplet": 1,
+            "line": 2,
+            "original": "",
+            "replacement": "homesick",
+            "why": "Bremer always thinks of the homes behind the travelers; to her an expedition is hundreds of homesick men."
+          }
+        ]
+      }
+    }
+  }
+}

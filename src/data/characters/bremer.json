@@ -1,0 +1,114 @@
+{
+  "id": "bremer",
+  "order": 4,
+  "name": "Fredrika Bremer",
+  "shortName": "Bremer",
+  "pronoun": "her",
+  "source": "The Homes of the New World (1853)",
+  "era": "19th-century Sweden and America",
+  "accent": "#4A6B3A",
+  "outline": "outlines/bremer.svg",
+  "lens": {
+    "summary": "Bremer as the traveler of 1849–51, writing letters home to her sister about American homes, women and slavery.",
+    "values": [
+      "The home as the moral center of life",
+      "Women's education, work and independence",
+      "Freedom and Christian faith",
+      "Quiet, practical goodness over show"
+    ],
+    "condemns": [
+      "Slavery, and the hypocrisy of a free, Christian nation that keeps it",
+      "Empty grandeur and loud display",
+      "Lives without a home or a purpose"
+    ],
+    "sources": [
+      "The Homes of the New World (1853), letters from Newburgh (A. J. Downing's home)",
+      "Letters from Concord (Emerson) and Lowell (the mill girls)",
+      "Letters from the South (slavery)"
+    ]
+  },
+  "ghazal": {
+    "self": {
+      "couplets": [
+        ["I crossed the lifeless grey Atlantic, head high with hopes of the New World;", "Not places or monuments, nor adventure, I came to learn the art of home."],
+        ["To Newburgh I came, roses lining my porch a gentle host had planted;", "His cottage on the river taught me a new meaning with quiet of home."],
+        ["With my heart in my chest, excitement to spare, I see Emerson speak of soul; it stood alone.", "More than the man, I loved his mind, but to me the soul still needs a rampart of home."],
+        ["The mill girls I watched, bent at Lowell's looms, all their books lined up beside them;", "I saw women earning bread and thought, a sight to see; I called it a brave start of home."],
+        ["The wild young world I longed to be at now turns a different color, from gold to rust;", "This palace full of wonder and amazement turned loud and a fraud, not a great fit of home."],
+        ["More similar than I thought to the country abroad, this young country at last;", "Most likely, like us, it will follow its path, so similar to home, but more grit of home."],
+        ["Fredrika, you crossed an ocean to judge their houses room by room,", "But to your surprise, found in every hearth your home country's counterpart of home."]
+      ]
+    },
+    "povs": {
+      "odysseus": {
+        "status": "draft",
+        "couplets": [
+          ["I crossed the wine-dark Atlantic, head high with hopes of the New World;", "Not places or monuments, nor plunder, I came to learn the art of home."],
+          ["To Newburgh I came, roses lining my porch a generous host had planted;", "His hall on the river taught me a new meaning with quiet of home."],
+          ["With my heart in my chest, excitement to spare, I see Emerson speak of soul; it stood alone.", "More than the man, I loved his cunning, but to me the soul still needs a rampart of home."],
+          ["The weaving women I watched, bent at Lowell's looms, all their books lined up beside them;", "I saw women earning bread and thought, a sight to see; I called it a wise start of home."],
+          ["The wild young world I longed to be at now turns a different color, from gold to rust;", "This palace full of wonder and amazement turned loud and a feast, not a great fit of home."],
+          ["More similar than I thought to the country abroad, this young country at last;", "Most likely, like us, it will follow its fate, so similar to home, but more grit of home."],
+          ["Fredrika, you crossed an ocean to honor their houses room by room,", "But to your surprise, found in every hearth your home country's counterpart of home."]
+        ],
+        "notes": [
+          { "couplet": 1, "line": 1, "original": "lifeless grey", "replacement": "wine-dark", "why": "Odysseus knows the sea as Homer names it, \"the wine-dark sea\"; to a sailor it is alive and god-filled, never lifeless." },
+          { "couplet": 1, "line": 2, "original": "adventure", "replacement": "plunder", "why": "A Greek captain crosses the sea for spoils; Odysseus would notice first that she wanted no plunder (Book 9, Ismarus)." },
+          { "couplet": 2, "line": 1, "original": "gentle", "replacement": "generous", "why": "Odysseus judges hosts by their generosity to guests (xenia), like Alcinous, whose garden and gifts he praises (Book 7)." },
+          { "couplet": 2, "line": 2, "original": "cottage", "replacement": "hall", "why": "In Odysseus's world a host receives guests in his hall (megaron); he would describe any welcoming house that way." },
+          { "couplet": 3, "line": 2, "original": "mind", "replacement": "cunning", "why": "The mind Odysseus loves is a cunning one (mētis); a great speaker earns his respect by cleverness." },
+          { "couplet": 4, "line": 1, "original": "mill girls", "replacement": "weaving women", "why": "Odysseus knows women at the loom as honored figures: Penelope at her web (Book 2) and the skilled weavers of the Phaeacians (Book 7)." },
+          { "couplet": 4, "line": 2, "original": "brave", "replacement": "wise", "why": "Penelope, the weaver Odysseus loves, is called \"wise\" (periphrōn); he would praise working women in her terms." },
+          { "couplet": 5, "line": 2, "original": "fraud", "replacement": "feast", "why": "A great house turned loud with feasting reminds Odysseus of the suitors in his own hall (Book 1): a home gone wrong." },
+          { "couplet": 6, "line": 2, "original": "path", "replacement": "fate", "why": "For a Greek, a nation does not choose its path; it follows the fate the gods spin for it." },
+          { "couplet": 7, "line": 1, "original": "judge", "replacement": "honor", "why": "By the law of xenia a guest honors her hosts; Odysseus would not say a guest came to judge them." }
+        ]
+      },
+      "thorfinn": {
+        "status": "draft",
+        "couplets": [
+          ["I crossed the lifeless grey Atlantic, head high with hopes of Vinland;", "Not places or monuments, nor battle, I came to learn the art of home."],
+          ["To Newburgh I came, roses lining my porch a gentle farmer had planted;", "His cottage on the river taught me a new meaning with quiet of home."],
+          ["With my heart in my chest, excitement to spare, I see Emerson speak of soul; it stood alone.", "More than the man, I loved his mind, but to me the soul still needs a rampart of home."],
+          ["The mill girls I watched, bent at Lowell's looms, all their books lined up beside them;", "I saw free women earning bread and thought, a sight to see; I called it a brave start of home."],
+          ["The wild young world I longed to be at now turns a different color, from gold to blood;", "This palace full of wonder and amazement turned loud and a fraud, not a great fit of home."],
+          ["More similar than I thought to the country abroad, this young country at last;", "Most likely, like us, it will follow its wars, so similar to home, but more grit of home."],
+          ["Fredrika, you crossed an ocean to know their houses room by room,", "But to your surprise, found in every hearth your home country's counterpart of home."]
+        ],
+        "notes": [
+          { "couplet": 1, "line": 1, "original": "the New World", "replacement": "Vinland", "why": "Thorfinn's dream is Vinland, the land west across the Atlantic where he hopes to build a home without war." },
+          { "couplet": 1, "line": 2, "original": "adventure", "replacement": "battle", "why": "Thorfinn would notice that she crossed the ocean for something other than battle, as he finally wants to." },
+          { "couplet": 2, "line": 1, "original": "host", "replacement": "farmer", "why": "Thorfinn found peace planting fields on Ketil's farm; the man who plants is a farmer first (Farmland arc)." },
+          { "couplet": 4, "line": 2, "original": "", "replacement": "free", "why": "A former slave, Thorfinn notices that these women work freely and are paid; that is his vow for Vinland." },
+          { "couplet": 5, "line": 1, "original": "rust", "replacement": "blood", "why": "Thorfinn fears every promised land turns to bloodshed; he sees the New World's decay as violence." },
+          { "couplet": 6, "line": 2, "original": "path", "replacement": "wars", "why": "Thorfinn fears a young country will repeat the old world's wars, the cycle he wants Vinland to escape." },
+          { "couplet": 7, "line": 1, "original": "judge", "replacement": "know", "why": "\"Just humans lost like me\": Thorfinn's way is to understand people, not judge them." }
+        ]
+      },
+      "cabeza": {
+        "status": "draft",
+        "couplets": [
+          ["I crossed the lifeless grey Atlantic, head high with hopes of the Indies;", "Not gold or monuments, nor adventure, I came to learn the art of home."],
+          ["To Newburgh I came, roses lining my porch a gentle host had planted;", "His humble cottage on the river taught me a new meaning with quiet of home."],
+          ["With my heart in my chest, excitement to spare, I see Emerson speak of soul; it stood godless.", "More than the man, I doubted his mind, but to me the soul still needs a rampart of home."],
+          ["The mill girls I watched, bent at Lowell's looms, all their books lined up beside them;", "I saw women earning bread and thought, a blessing to see; I called it a brave start of home."],
+          ["The wild young world I longed to be at now turns a different color, from gold to rust;", "This palace full of wonder and amazement turned greedy and a fraud, not a great fit of home."],
+          ["More similar than I thought to old Spain, this young country at last;", "Most likely, like us, it will follow its conquests, so similar to home, but more grit of home."],
+          ["Fredrika, you crossed an ocean to judge their houses room by room,", "But to your surprise, found in every hearth a Christian counterpart of home."]
+        ],
+        "notes": [
+          { "couplet": 1, "line": 1, "original": "the New World", "replacement": "the Indies", "why": "Spaniards of Cabeza's time called the Americas \"the Indies\"; it is the name he would use." },
+          { "couplet": 1, "line": 2, "original": "places", "replacement": "gold", "why": "Cabeza came for gold and \"returned empty-handed\"; he would be struck that she came for no treasure at all." },
+          { "couplet": 2, "line": 2, "original": "", "replacement": "humble", "why": "Cabeza learned humility living in simple native dwellings; he praises a house for being humble." },
+          { "couplet": 3, "line": 1, "original": "alone", "replacement": "godless", "why": "A soul that \"stands alone\" without God troubles a man who credits God with every rescue in La Relación." },
+          { "couplet": 3, "line": 2, "original": "loved", "replacement": "doubted", "why": "Cabeza's faith is traditional; he would doubt a thinker who puts the soul above the Church." },
+          { "couplet": 4, "line": 2, "original": "sight", "replacement": "blessing", "why": "Cabeza, who once begged for bread, sees honest work rewarded with bread as a blessing from God." },
+          { "couplet": 5, "line": 2, "original": "loud", "replacement": "greedy", "why": "Greed is the sin Cabeza names most; a land of gold turned false is, to him, a land turned greedy." },
+          { "couplet": 6, "line": 1, "original": "the country abroad", "replacement": "old Spain", "why": "Cabeza would compare the young country to his own Spain, the empire he watched conquer and enslave (ch. 33–34)." },
+          { "couplet": 6, "line": 2, "original": "path", "replacement": "conquests", "why": "Having seen Spain's path in the Americas, Cabeza expects any young power to follow it into conquest." },
+          { "couplet": 7, "line": 2, "original": "your home country's", "replacement": "a Christian", "why": "Cabeza found shared humanity among strangers and would name the common ground in every home as Christian." }
+        ]
+      }
+    }
+  }
+}

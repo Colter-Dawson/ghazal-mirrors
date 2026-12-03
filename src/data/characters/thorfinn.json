@@ -1,0 +1,322 @@
+{
+  "id": "thorfinn",
+  "order": 2,
+  "name": "Thorfinn",
+  "pronoun": "his",
+  "source": "Vinland Saga (Makoto Yukimura; manga and anime)",
+  "era": "11th-century Viking world",
+  "accent": "#8A3B2B",
+  "outline": "outlines/thorfinn.svg",
+  "lens": {
+    "summary": "Thorfinn after his redemption (end of the anime's second season): a former slave and killer who has sworn off violence.",
+    "values": [
+      "Having no enemies: seeing every person as a human being",
+      "True strength without a sword, as his father Thors taught",
+      "Honest labor, farming, and building a peaceful land (Vinland)",
+      "Facing one's past instead of running from it"
+    ],
+    "condemns": [
+      "Revenge, which emptied his own life",
+      "Killing, and war treated as glory",
+      "Slavery, which he lived through on Ketil's farm"
+    ],
+    "sources": [
+      "Vinland Saga, Prologue arc / anime Season 1 (Thors: \"You have no enemies\"; \"A true warrior doesn't need a sword\")",
+      "Farmland arc / anime Season 2 (life as a slave, friendship with Einar, the vow to build a land without war or slavery)"
+    ]
+  },
+  "ghazal": {
+    "title": "Thorfinn (Anime Version)",
+    "self": {
+      "couplets": [
+        [
+          "Battle-hardened, a soul in constant torment, fighting,",
+          "Revenge is all that must be taken, a life for a life, of confident fighting."
+        ],
+        [
+          "Father killed, but why? An innocent man who relents fighting.",
+          "By whom? But a group of bandits; to kill them all, constant fighting."
+        ],
+        [
+          "Side by side, plunder and stealing, no more am I better, fervent fighting,",
+          "To challenge again the man who slew my father, persistent fighting."
+        ],
+        [
+          "To have your only goal stolen from you, a man killed, compliant fighting,",
+          "No meaning to continue; for what purpose do you live? Immanent fighting."
+        ],
+        [
+          "For what reason is there to fight? Lost, unsaid, inherent fighting.",
+          "Restart again in peace and comfort, no longer present fighting."
+        ],
+        [
+          "To remember my father's words: \"Thorfinn, who are your enemies?\" Stop ardent fighting.",
+          "I have no enemies, just humans lost like me, but I remember now: nonexistent fighting."
+        ]
+      ]
+    },
+    "povs": {
+      "odysseus": {
+        "status": "draft",
+        "couplets": [
+          [
+            "Battle-hardened, a soul in constant glory, fighting,",
+            "Revenge is all that must be taken, a life for a life, of confident fighting."
+          ],
+          [
+            "Father killed, but why? A noble man who relents fighting.",
+            "By whom? But a group of bandits; to kill them all, patient fighting."
+          ],
+          [
+            "Side by side, plunder and glory, no less am I worthy, fervent fighting,",
+            "To challenge again the man who slew my father, persistent fighting."
+          ],
+          [
+            "To have your only goal stolen from you, your honor robbed, compliant fighting,",
+            "No choice but continue; for what purpose do you live? Immanent fighting."
+          ],
+          [
+            "For what reason is there to fight? Home, glory, inherent fighting.",
+            "Return again in peace and comfort, no longer present fighting."
+          ],
+          [
+            "To remember my father's words: \"Thorfinn, who are your enemies?\" Stop ardent fighting.",
+            "I have few enemies, just humans lost like me, but Zeus commands now: nonexistent fighting."
+          ]
+        ],
+        "notes": [
+          {
+            "couplet": 1,
+            "line": 1,
+            "original": "torment",
+            "replacement": "glory",
+            "why": "For Odysseus a life spent in battle earns kleos, the glory that outlives a man; he would not call it torment (Book 11, Achilles)."
+          },
+          {
+            "couplet": 2,
+            "line": 1,
+            "original": "An innocent",
+            "replacement": "A noble",
+            "why": "Odysseus measures men by rank and excellence (aretē), not innocence; a great warrior who lays down arms is noble."
+          },
+          {
+            "couplet": 2,
+            "line": 2,
+            "original": "constant",
+            "replacement": "patient",
+            "why": "\"Much-enduring\" Odysseus waits years and hides in disguise before striking; to him, good revenge is patient (Books 13–22)."
+          },
+          {
+            "couplet": 3,
+            "line": 1,
+            "original": "stealing, no more am I better",
+            "replacement": "glory, no less am I worthy",
+            "why": "Odysseus raids Ismarus and shares out the spoils without shame (Book 9); plunder in war is a mark of worth, not a fall."
+          },
+          {
+            "couplet": 4,
+            "line": 1,
+            "original": "a man killed",
+            "replacement": "your honor robbed",
+            "why": "Losing the chance at revenge is, to Odysseus, a theft of honor, like a prize taken from a hero."
+          },
+          {
+            "couplet": 5,
+            "line": 1,
+            "original": "Lost, unsaid",
+            "replacement": "Home, glory",
+            "why": "Odysseus has a ready answer to why a man fights: for homecoming (nostos) and glory (kleos)."
+          },
+          {
+            "couplet": 5,
+            "line": 2,
+            "original": "Restart",
+            "replacement": "Return",
+            "why": "Peace, for Odysseus, is not a restart but a return home, the whole shape of his own story."
+          },
+          {
+            "couplet": 6,
+            "line": 2,
+            "original": "no",
+            "replacement": "few",
+            "why": "Odysseus could never say he has no enemies; he has many, and he punishes them (Book 22)."
+          },
+          {
+            "couplet": 6,
+            "line": 2,
+            "original": "I remember",
+            "replacement": "Zeus commands",
+            "why": "Odysseus stops fighting only when Athena, sent by Zeus, orders peace at the end of the epic (Book 24)."
+          },
+          {
+            "couplet": 4,
+            "line": 2,
+            "original": "meaning to",
+            "replacement": "choice but",
+            "why": "\"Bear up, my heart; you have endured worse\" (Book 20): to much-enduring Odysseus, there is no choice but to go on."
+          }
+        ]
+      },
+      "cabeza": {
+        "status": "draft",
+        "couplets": [
+          [
+            "Sin-hardened, a soul in constant torment, fighting,",
+            "Revenge is all that must be taken, a life for a life, of violent fighting."
+          ],
+          [
+            "Father killed, but why? A Christian man who relents fighting.",
+            "By whom? But a group of soldiers; to kill them all, constant fighting."
+          ],
+          [
+            "Side by side, plunder and stealing, no more am I Christian, fervent fighting,",
+            "To challenge again the man who slew my father, persistent fighting."
+          ],
+          [
+            "To have your only goal stolen from you, a man killed, compliant fighting,",
+            "No meaning to continue; for what purpose do you live? Penitent fighting."
+          ],
+          [
+            "For what reason is there to fight? Lost, unsaid, inherent fighting.",
+            "Restart again in mercy and healing, no longer present fighting."
+          ],
+          [
+            "To remember my father's words: \"Thorfinn, who are your enemies?\" Stop ardent fighting.",
+            "I have no enemies, just brothers lost like me, but I remember now: nonexistent fighting."
+          ]
+        ],
+        "notes": [
+          {
+            "couplet": 1,
+            "line": 1,
+            "original": "Battle-hardened",
+            "replacement": "Sin-hardened",
+            "why": "Cabeza judges a soul by its sins; he once counted himself among those who \"crushed, killed, and demeaned.\""
+          },
+          {
+            "couplet": 1,
+            "line": 2,
+            "original": "confident",
+            "replacement": "violent",
+            "why": "Cabeza began his voyage \"so confident\" too, and learned that such confidence was only violence (ch. 32–34)."
+          },
+          {
+            "couplet": 2,
+            "line": 1,
+            "original": "An innocent",
+            "replacement": "A Christian",
+            "why": "To Cabeza, a man who refuses to fight and forgives acts as a Christian should, whatever his people."
+          },
+          {
+            "couplet": 2,
+            "line": 2,
+            "original": "bandits",
+            "replacement": "soldiers",
+            "why": "Cabeza knows armed men who kill for a master are soldiers like the ones he sailed with."
+          },
+          {
+            "couplet": 4,
+            "line": 2,
+            "original": "Immanent",
+            "replacement": "Penitent",
+            "why": "Cabeza reads despair as the start of penance, as his own suffering became; \"penitent\" is his word for himself."
+          },
+          {
+            "couplet": 5,
+            "line": 2,
+            "original": "peace and comfort",
+            "replacement": "mercy and healing",
+            "why": "Cabeza's new life began as a healer among native peoples; mercy and healing are his picture of restarting (ch. 15, 21–22)."
+          },
+          {
+            "couplet": 6,
+            "line": 2,
+            "original": "humans",
+            "replacement": "brothers",
+            "why": "Cabeza calls the people he protected \"my brothers\"; shared humanity is the lesson of his journey."
+          },
+          {
+            "couplet": 3,
+            "line": 1,
+            "original": "better",
+            "replacement": "Christian",
+            "why": "Cabeza watched his own countrymen plunder and enslave (ch. 33–34); to him a plunderer has stopped acting as a Christian."
+          }
+        ]
+      },
+      "bremer": {
+        "status": "draft",
+        "couplets": [
+          [
+            "Battle-hardened, a boy in constant torment, fighting,",
+            "Revenge is all that must be taken, a life for a life, of confident fighting."
+          ],
+          [
+            "Father killed, but why? A gentle man who relents fighting.",
+            "By whom? But a group of bandits; to kill them all, constant fighting."
+          ],
+          [
+            "Side by side, plunder and slaving, no more am I better, fervent fighting,",
+            "To challenge again the man who slew my father, persistent fighting."
+          ],
+          [
+            "To have your only goal stolen from you, a man killed, compliant fighting,",
+            "No home to continue; for what purpose do you live? Immanent fighting."
+          ],
+          [
+            "For what reason is there to fight? Lost, unsaid, inherent fighting.",
+            "Restart again in hearth and comfort, no longer present fighting."
+          ],
+          [
+            "To remember my father's words: \"Thorfinn, who are your enemies?\" Stop ardent fighting.",
+            "I have no enemies, just souls homesick like me, but I remember now: nonexistent fighting."
+          ]
+        ],
+        "notes": [
+          {
+            "couplet": 1,
+            "line": 1,
+            "original": "soul",
+            "replacement": "boy",
+            "why": "Bremer, who wrote about children and their upbringing, would see first a child who lost his home, not a warrior."
+          },
+          {
+            "couplet": 2,
+            "line": 1,
+            "original": "An innocent",
+            "replacement": "A gentle",
+            "why": "Bremer admired gentle, peaceable men at home, like the \"gentle host\" of her own ghazal (A. J. Downing at Newburgh)."
+          },
+          {
+            "couplet": 3,
+            "line": 1,
+            "original": "stealing",
+            "replacement": "slaving",
+            "why": "Bremer condemned slavery wherever she saw it in America; raiders who take captives are, to her, slavers."
+          },
+          {
+            "couplet": 4,
+            "line": 2,
+            "original": "meaning",
+            "replacement": "home",
+            "why": "For Bremer, purpose lives in a home; a person with no home has lost the meaning of life."
+          },
+          {
+            "couplet": 5,
+            "line": 2,
+            "original": "peace",
+            "replacement": "hearth",
+            "why": "Bremer's peace is domestic: the hearth, \"the art of home.\""
+          },
+          {
+            "couplet": 6,
+            "line": 2,
+            "original": "humans lost",
+            "replacement": "souls homesick",
+            "why": "A traveler writing home to her sister, Bremer sees everyone as a homesick soul, as she was."
+          }
+        ]
+      }
+    }
+  }
+}

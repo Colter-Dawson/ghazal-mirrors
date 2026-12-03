@@ -1,0 +1,474 @@
+{
+  "id": "odysseus",
+  "order": 1,
+  "name": "Odysseus",
+  "pronoun": "his",
+  "source": "Homer, The Odyssey",
+  "era": "Ancient Greece",
+  "accent": "#2B5C8A",
+  "outline": "outlines/odysseus.svg",
+  "lens": {
+    "summary": "Odysseus as he stands at the end of the Odyssey: home again, king again, and sure his revenge was just.",
+    "values": [
+      "Cunning (mētis) and the skill of telling a good story",
+      "Glory (kleos) won in war and kept alive in song",
+      "Homecoming (nostos) and loyalty to his own household",
+      "Guest-friendship (xenia) and honoring the gods"
+    ],
+    "condemns": [
+      "Weakness and dishonor",
+      "Breaking the laws of hospitality, as the Cyclops and the suitors do",
+      "Dying far from home, with no name left behind"
+    ],
+    "sources": [
+      "The Odyssey, Book 1 (Orestes praised for avenging his father)",
+      "Book 5 (the raft and Poseidon's storm)",
+      "Book 9 (the Cyclops; \"I am Odysseus... known to all for my wiles\")",
+      "Books 22–24 (the suitors, Penelope, and the peace Athena commands)"
+    ]
+  },
+  "ghazal": {
+    "self": {
+      "couplets": [
+        [
+          "A complicated, lost and off-course, a confused, wandering man,",
+          "Riddled with stories of grandeur, perhaps a lying man."
+        ],
+        [
+          "A victor standing triumphant, a brilliant, conquering man,",
+          "But what is a victory if it means your soul is a capsizing man?"
+        ],
+        [
+          "Alone in a field, left to his devices, a crying man,",
+          "Yearning for home but held back by gods, conniving man."
+        ],
+        [
+          "A short story it should have been, but a loud, pride-showing man,",
+          "An effort to escape left his crew dying, his time expiring, man."
+        ],
+        [
+          "Home to rest, but what did he find? A lot of gormandizing men",
+          "Taking revenge on his mind; no one can stop him from complaining, man."
+        ],
+        [
+          "A lone, forgotten man in his own land, in the fog, devising man,",
+          "To return what is rightfully his — wife, child, and land — a vengeful man."
+        ],
+        [
+          "Slaughtered and laid dying, heaped in a mound, piling man,",
+          "Once more a king in his land, returned to his spot as a ruling man."
+        ],
+        [
+          "So well be your story, young Odysseus; I'll make you a beautifying man.",
+          "Settle with your heart and don't go astray; be like before, a loving man."
+        ]
+      ]
+    },
+    "povs": {
+      "thorfinn": {
+        "status": "draft",
+        "couplets": [
+          [
+            "A complicated, lost and off-course, a hurting, wandering man,",
+            "Riddled with stories of battle, perhaps a hiding man."
+          ],
+          [
+            "A victor standing triumphant, a bloodied, killing man,",
+            "But what is a victory if it means your soul is a capsizing man?"
+          ],
+          [
+            "Alone in a field, left to his devices, a crying man,",
+            "Yearning for home but held back by swords, weary man."
+          ],
+          [
+            "A short story it should have been, but a loud, pride-showing man,",
+            "An effort to escape left his crew dying, his friends expiring, man."
+          ],
+          [
+            "Home to rest, but what did he find? A lot of hungry men",
+            "Taking revenge on his mind; no one can stop him from hating, man."
+          ],
+          [
+            "A lone, forgotten man in his own land, in the fog, brooding man,",
+            "To return what is rightfully his — wife, child, and land — a lost man."
+          ],
+          [
+            "Slaughtered and laid dying, heaped in a mound, fellow man,",
+            "Once more a king in his land, returned to his spot as a ruined man."
+          ],
+          [
+            "So well be your story, young Odysseus; I'll make you a farming man.",
+            "Settle with your heart and don't go to war; be like before, a loving man."
+          ]
+        ],
+        "notes": [
+          {
+            "couplet": 1,
+            "line": 1,
+            "original": "confused",
+            "replacement": "hurting",
+            "why": "Thorfinn spent his youth lost in grief for his father, so he reads another man's confusion as pain (Prologue arc)."
+          },
+          {
+            "couplet": 1,
+            "line": 2,
+            "original": "grandeur",
+            "replacement": "battle",
+            "why": "To Thorfinn the stories warriors tell are about battle, and he knows that battle is the story he once lived inside."
+          },
+          {
+            "couplet": 1,
+            "line": 2,
+            "original": "lying",
+            "replacement": "hiding",
+            "why": "Thorfinn hid from his own grief behind fighting; he sees big stories as a place to hide, not simple lies."
+          },
+          {
+            "couplet": 2,
+            "line": 1,
+            "original": "brilliant, conquering",
+            "replacement": "bloodied, killing",
+            "why": "After his redemption Thorfinn refuses to treat killing as glory; a conqueror, to him, is a man covered in blood."
+          },
+          {
+            "couplet": 4,
+            "line": 2,
+            "original": "time",
+            "replacement": "friends",
+            "why": "Thorfinn counts the cost of violence in people lost, not time; the Farmland arc is haunted by the men he killed."
+          },
+          {
+            "couplet": 5,
+            "line": 1,
+            "original": "gormandizing",
+            "replacement": "hungry",
+            "why": "\"I have no enemies\": Thorfinn sees the suitors as hungry, lost humans rather than villains (Farmland arc)."
+          },
+          {
+            "couplet": 5,
+            "line": 2,
+            "original": "complaining",
+            "replacement": "hating",
+            "why": "Thorfinn knows from chasing Askeladd that no one can talk a man out of hatred once revenge fills his mind."
+          },
+          {
+            "couplet": 6,
+            "line": 1,
+            "original": "devising",
+            "replacement": "brooding",
+            "why": "Thorfinn recognizes the silent, inward brooding of a man planning revenge, because he lived it for years."
+          },
+          {
+            "couplet": 6,
+            "line": 2,
+            "original": "vengeful",
+            "replacement": "lost",
+            "why": "To post-redemption Thorfinn, a vengeful man is a lost man; revenge left him with no purpose at all."
+          },
+          {
+            "couplet": 7,
+            "line": 2,
+            "original": "ruling",
+            "replacement": "ruined",
+            "why": "Thorfinn learned that winning by killing ruins the winner; the throne does not undo the slaughter."
+          },
+          {
+            "couplet": 8,
+            "line": 1,
+            "original": "beautifying",
+            "replacement": "farming",
+            "why": "Thorfinn found redemption clearing fields on Ketil's farm; he would wish the same quiet work on Odysseus (Farmland arc)."
+          },
+          {
+            "couplet": 3,
+            "line": 2,
+            "original": "gods",
+            "replacement": "swords",
+            "why": "Thors taught that \"a true warrior doesn't need a sword\"; Thorfinn blames swords, not gods, for keeping a man from home (Prologue arc)."
+          },
+          {
+            "couplet": 3,
+            "line": 2,
+            "original": "conniving",
+            "replacement": "weary",
+            "why": "Thorfinn knows the exhaustion of years of fighting, so he sees weariness where the original sees scheming."
+          },
+          {
+            "couplet": 7,
+            "line": 1,
+            "original": "piling",
+            "replacement": "fellow",
+            "why": "\"Just humans lost like me\": Thorfinn insists every body in the heap was a fellow human, not an enemy."
+          },
+          {
+            "couplet": 8,
+            "line": 2,
+            "original": "astray",
+            "replacement": "to war",
+            "why": "His father taught that \"a true warrior doesn't need a sword\"; the one way Thorfinn would warn a man to stray is into war (Prologue arc)."
+          }
+        ]
+      },
+      "cabeza": {
+        "status": "draft",
+        "couplets": [
+          [
+            "A shipwrecked, lost and off-course, a hungry, wandering man,",
+            "Riddled with stories of grandeur, surely a lying man."
+          ],
+          [
+            "A victor standing triumphant, a brutal, plundering man,",
+            "But what is a victory if it means your soul is a capsizing man?"
+          ],
+          [
+            "Alone in a field, left to his devices, a praying man,",
+            "Yearning for home but held back by idols, conniving man."
+          ],
+          [
+            "A short story it should have been, but a loud, pride-showing man,",
+            "An effort to escape left his crew dying, himself surviving, man."
+          ],
+          [
+            "Home to rest, but what did he find? A lot of greedy men",
+            "Taking revenge on his mind; no one can stop him from sinning, man."
+          ],
+          [
+            "A lone, forgotten man in his own land, in the fog, humbled man,",
+            "To return what is rightfully his — wife, child, and land — a merciless man."
+          ],
+          [
+            "Slaughtered and laid dying, heaped in a mound, butchering man,",
+            "Once more a king in his land, returned to his spot as a ruling man."
+          ],
+          [
+            "So well be your story, young Odysseus; I'll make you a penitent man.",
+            "Settle with your God and don't go astray; be like before, a loving man."
+          ]
+        ],
+        "notes": [
+          {
+            "couplet": 1,
+            "line": 1,
+            "original": "complicated",
+            "replacement": "shipwrecked",
+            "why": "Cabeza de Vaca was wrecked again and again on the Gulf coast; he would see a lost sailor first as a fellow castaway (La Relación, ch. 10–12)."
+          },
+          {
+            "couplet": 1,
+            "line": 1,
+            "original": "confused",
+            "replacement": "hungry",
+            "why": "Hunger is the constant word in La Relación; Cabeza judges a wanderer's state by his body before his mind."
+          },
+          {
+            "couplet": 1,
+            "line": 2,
+            "original": "perhaps",
+            "replacement": "surely",
+            "why": "Cabeza opens his account to the king by insisting he reports only what he saw; grand tales make him suspicious (Proem)."
+          },
+          {
+            "couplet": 2,
+            "line": 1,
+            "original": "brilliant, conquering",
+            "replacement": "brutal, plundering",
+            "why": "After his journey Cabeza condemns conquest for treasure and argues native peoples must be won by kindness, not force (ch. 32–34)."
+          },
+          {
+            "couplet": 3,
+            "line": 1,
+            "original": "crying",
+            "replacement": "praying",
+            "why": "Stripped and alone, Cabeza turned his weeping into prayer; he reads a lone crying man as a man calling on God."
+          },
+          {
+            "couplet": 4,
+            "line": 2,
+            "original": "his time expiring",
+            "replacement": "himself surviving",
+            "why": "Cabeza never forgave Narváez for telling his men it was every man for himself while he saved his own boat (ch. 10)."
+          },
+          {
+            "couplet": 5,
+            "line": 2,
+            "original": "complaining",
+            "replacement": "sinning",
+            "why": "To a penitent Christian, revenge is not a grievance but a sin; vengeance belongs to God."
+          },
+          {
+            "couplet": 6,
+            "line": 2,
+            "original": "vengeful",
+            "replacement": "merciless",
+            "why": "Mercy is Cabeza's highest virtue after his journey, so he names revenge by what it lacks."
+          },
+          {
+            "couplet": 8,
+            "line": 1,
+            "original": "beautifying",
+            "replacement": "penitent",
+            "why": "\"Penitent\" is Cabeza's own word for himself; the best ending he can wish anyone is repentance."
+          },
+          {
+            "couplet": 8,
+            "line": 2,
+            "original": "heart",
+            "replacement": "God",
+            "why": "Cabeza credits God for every rescue in his account; peace, to him, comes from settling with God, not the self."
+          },
+          {
+            "couplet": 3,
+            "line": 2,
+            "original": "gods",
+            "replacement": "idols",
+            "why": "As a Christian, Cabeza would call the Greek gods idols; a man ruled by them is to be pitied, not admired."
+          },
+          {
+            "couplet": 5,
+            "line": 1,
+            "original": "gormandizing",
+            "replacement": "greedy",
+            "why": "Greed is the sin Cabeza names most; men feasting on another's goods are greedy before they are gluttons."
+          },
+          {
+            "couplet": 6,
+            "line": 1,
+            "original": "devising",
+            "replacement": "humbled",
+            "why": "Being alone and forgotten is what humbled Cabeza and began his change; he reads the same in Odysseus (ch. 12–16)."
+          },
+          {
+            "couplet": 7,
+            "line": 1,
+            "original": "piling",
+            "replacement": "butchering",
+            "why": "Cabeza saw Spanish slavers kill and carry off native people, and he names such slaughter plainly (ch. 33–34)."
+          }
+        ]
+      },
+      "bremer": {
+        "status": "draft",
+        "couplets": [
+          [
+            "A complicated, lost and off-course, a homesick, wandering man,",
+            "Riddled with stories of grandeur, perhaps a boasting man."
+          ],
+          [
+            "A victor standing triumphant, a brilliant, homeless man,",
+            "But what is a victory if it means your soul is a capsizing man?"
+          ],
+          [
+            "Alone in a field, left to his devices, a crying man,",
+            "Yearning for home but held back by gods, faithful man."
+          ],
+          [
+            "A short story it should have been, but a loud, pride-showing man,",
+            "An effort to escape left his crew dying, their homes expiring, man."
+          ],
+          [
+            "Home to rest, but what did he find? A lot of hearth-invading men",
+            "Taking revenge on his mind; no one can stop him from complaining, man."
+          ],
+          [
+            "A lone, unwelcomed man in his own land, in the fog, devising man,",
+            "To return what is rightfully his — wife, child, and hearth — a vengeful man."
+          ],
+          [
+            "Slaughtered and laid dying, heaped in a mound, home-staining man,",
+            "Once more a king in his land, returned to his spot as a household man."
+          ],
+          [
+            "So well be your story, young Odysseus; I'll make you a home-keeping man.",
+            "Settle by your hearth and don't go astray; be like before, a loving man."
+          ]
+        ],
+        "notes": [
+          {
+            "couplet": 1,
+            "line": 1,
+            "original": "confused",
+            "replacement": "homesick",
+            "why": "Bremer measures every traveler by home; she would read his wandering as homesickness, which she felt in her own letters to her sister."
+          },
+          {
+            "couplet": 1,
+            "line": 2,
+            "original": "lying",
+            "replacement": "boasting",
+            "why": "Bremer distrusts loud display and \"empty grandeur\"; grand stories sound to her like boasting more than lying."
+          },
+          {
+            "couplet": 2,
+            "line": 1,
+            "original": "conquering",
+            "replacement": "homeless",
+            "why": "For Bremer a victory far from one's own hearth is hollow; a conqueror abroad is a man without a home."
+          },
+          {
+            "couplet": 5,
+            "line": 1,
+            "original": "gormandizing",
+            "replacement": "hearth-invading",
+            "why": "What offends Bremer is not the eating but the invasion of a home, the center of moral life in her book."
+          },
+          {
+            "couplet": 6,
+            "line": 1,
+            "original": "forgotten",
+            "replacement": "unwelcomed",
+            "why": "Bremer's travels depended on welcome in strangers' homes; being unwelcome in your own home is the deepest loss she can imagine."
+          },
+          {
+            "couplet": 6,
+            "line": 2,
+            "original": "land",
+            "replacement": "hearth",
+            "why": "Bremer would put the hearth, not the land, in the list of what a man returns to; her book is about homes, not territory."
+          },
+          {
+            "couplet": 7,
+            "line": 1,
+            "original": "piling",
+            "replacement": "home-staining",
+            "why": "The slaughter happens inside the house; to Bremer, blood on the floor defiles the very home he fought to regain."
+          },
+          {
+            "couplet": 7,
+            "line": 2,
+            "original": "ruling",
+            "replacement": "household",
+            "why": "Bremer cares less about kings than about the head of a household; she would describe his return in domestic terms."
+          },
+          {
+            "couplet": 8,
+            "line": 1,
+            "original": "beautifying",
+            "replacement": "home-keeping",
+            "why": "Bremer's highest praise is for those who keep a good home, which she called an art worth crossing an ocean to learn."
+          },
+          {
+            "couplet": 8,
+            "line": 2,
+            "original": "with your heart",
+            "replacement": "by your hearth",
+            "why": "Bremer locates peace at the hearth, the image she returns to throughout The Homes of the New World."
+          },
+          {
+            "couplet": 3,
+            "line": 2,
+            "original": "conniving",
+            "replacement": "faithful",
+            "why": "A man who keeps longing for his own wife and hearth for twenty years is, to Bremer, faithful above all."
+          },
+          {
+            "couplet": 4,
+            "line": 2,
+            "original": "his time",
+            "replacement": "their homes",
+            "why": "Bremer thinks of the families each sailor left; every dead crewman is a home that dies with him."
+          }
+        ]
+      }
+    }
+  }
+}
