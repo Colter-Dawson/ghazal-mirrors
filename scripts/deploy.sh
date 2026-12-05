@@ -10,7 +10,7 @@ cd dist
 rm -rf .git
 git init -q -b gh-pages
 git add -A
-git commit -q -m "Deploy site"
+git -c user.name="Colter Dawson" -c user.email="290181540+Colter-Dawson@users.noreply.github.com" commit -q -m "Deploy site"
 git push -q -f https://github.com/Colter-Dawson/ghazal-mirrors.git gh-pages
 rm -rf .git
 echo "Published: https://colter-dawson.github.io/ghazal-mirrors/ (live in about a minute)"
