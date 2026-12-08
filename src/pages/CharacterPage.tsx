@@ -49,7 +49,7 @@ export default function CharacterPage() {
     const next = new URLSearchParams(params)
     if (vid) next.set('pov', vid)
     else next.delete('pov')
-    setParams(next, { replace: false })
+    setParams(next, { replace: true })
   }
 
   return (

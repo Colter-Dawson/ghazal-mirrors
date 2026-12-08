@@ -19,7 +19,13 @@ export default function App() {
       <a className="skip-link" href="#main">Skip to content</a>
       <ScrollToTop />
       <header className="site-header">
-        <Link to="/" className="brand">Ghazal Mirrors</Link>
+        <Link to="/" className="brand" aria-label="Ghazal Mirrors, home">
+          <svg className="brand-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <rect width="32" height="32" rx="7" />
+            <path d="M13 7c-5 5-5 13 0 18M19 7c5 5 5 13 0 18" />
+          </svg>
+          <span>Ghazal Mirrors</span>
+        </Link>
         <nav aria-label="Site">
           <NavLink to="/" end>Characters</NavLink>
           <NavLink to="/about">About</NavLink>
